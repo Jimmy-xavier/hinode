@@ -43,7 +43,7 @@
     "autoprefixer": "^10.7.0",
     "cssnano": "^9.9.0",
     "cssnano-preset-advanced": "^10.0.0",
-    "hugo-bin": "0.167.0",
+    "hugo-bin": "0.169.2",
     "purgecss-whitelister": "^2.4.0"
   },
   "devDependencies": {
